@@ -6,16 +6,12 @@
 
 ## 🌍 Open source
 
-### [Turnito: reservas y citas para tu negocio](https://github.com/wolf-mtwo/turnito)
+### [Turnito: reservas y citas para tu negocio](https://wolf-mtwo.github.io/turnito)
 
-<!-- TODO: one-line description of turnito -->
+🚀 [Live app](https://wolf-mtwo.github.io/turnito) · 💻 [Source code](https://github.com/wolf-mtwo/turnito)
 
 <p align="center">
-  <a href="https://github.com/wolf-mtwo/turnito">
+  <a href="https://wolf-mtwo.github.io/turnito">
     <img src="assets/turnito.jpg" alt="turnito screenshot" width="600">
   </a>
 </p>
-
-
-
-
