@@ -16,7 +16,7 @@
   </a>
 </p>
 
-### [SimCo Helper](https://github.com/wolf-mtwo/simco-helper)
+### [SimCo helper: profit panel, production calculator, warehouse and a one-click AI analysis prompt.](https://github.com/wolf-mtwo/simco-helper)
 
 💻 [Source code](https://github.com/wolf-mtwo/simco-helper)
 
